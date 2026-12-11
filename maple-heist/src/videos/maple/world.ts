@@ -252,7 +252,7 @@ export class World {
     for (const [x, z] of [[24.0, -16.9], [24.65, -16.9], [26.4, -17.6]]) {
       const m = new THREE.Mesh(DRUM_GEO, lam("drumSolo", () => ({ color: COL.drum }))); m.position.set(x, 1.2, z); m.castShadow = true; R.add(m);
     }
-    for (const [x, z, yaw, ph] of [[48.5, -7.5, -0.5, 0], [51.5, -14.5, 0.4, 0.5]] as const) {
+    for (const [x, z, yaw, ph] of [[42.6, -5.6, 0.5, 0], [51.5, -14.5, 0.4, 0.5]] as const) {
       const c = policeCar(); c.g.position.set(x, 0, z); c.g.rotation.y = yaw; R.add(c.g); this.cops.push({ g: c.g, flash: (tt: number) => c.flash(tt, ph) });
     }
     // ---- the town (shot 2): houses on a grid, a church, the sugar bush ----

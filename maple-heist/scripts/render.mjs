@@ -1,11 +1,11 @@
-// usage: node scripts/render.mjs <out.mp4> [scale=1] [dpr] [concurrency=3] [frames a-b]
+// usage: node scripts/render.mjs <out.mp4> [scale=1] [dpr] [concurrency=1 (higher tears frames under swangle)] [frames a-b]
 // renders MapleShort with the preinstalled Chromium + software WebGL (swangle); prints progress every ~5 %
 import fs from "node:fs";
 import path from "node:path";
 if (process.env.REMOTION_TMP) { fs.mkdirSync(process.env.REMOTION_TMP, { recursive: true }); process.env.TEMP = process.env.TMP = process.env.TMPDIR = process.env.REMOTION_TMP; }
 const { bundle } = await import("@remotion/bundler");
 const { renderMedia, selectComposition } = await import("@remotion/renderer");
-const [out, scale = "1", dpr, conc = "3", range] = process.argv.slice(2);
+const [out, scale = "1", dpr, conc = "1", range] = process.argv.slice(2);
 const browserExecutable = process.env.CHROME || "/opt/pw-browsers/chromium";
 const chromiumOptions = { gl: process.env.GL || "swangle" };
 const inputProps = dpr ? { post: { dpr: Number(dpr) } } : {};
