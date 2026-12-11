@@ -1,1132 +1,1132 @@
 [
  {
   "word": "Eighteen",
-  "start": 0.277,
-  "end": 0.499
+  "start": 0.073,
+  "end": 0.582
  },
  {
   "word": "million",
-  "start": 0.534,
-  "end": 0.756
+  "start": 0.873,
+  "end": 1.309
  },
  {
   "word": "dollars",
-  "start": 0.792,
-  "end": 1.013
+  "start": 1.455,
+  "end": 2.473
  },
  {
   "word": "of",
-  "start": 1.405,
-  "end": 1.559
+  "start": 2.545,
+  "end": 2.618
  },
  {
   "word": "maple",
-  "start": 1.595,
-  "end": 1.817
+  "start": 2.764,
+  "end": 3.055
  },
  {
   "word": "syrup",
-  "start": 1.852,
-  "end": 2.074
+  "start": 3.127,
+  "end": 3.636
  },
  {
   "word": "Stolen",
-  "start": 2.363,
-  "end": 2.584
+  "start": 4.309,
+  "end": 4.8
  },
  {
   "word": "Quebec",
-  "start": 2.968,
-  "end": 3.19
+  "start": 5.353,
+  "end": 5.745
  },
  {
   "word": "Canada",
-  "start": 3.336,
-  "end": 3.625
+  "start": 5.964,
+  "end": 6.327
  },
  {
   "word": "makes",
-  "start": 3.772,
-  "end": 3.993
+  "start": 6.473,
+  "end": 6.618
  },
  {
   "word": "most",
-  "start": 4.029,
-  "end": 4.183
+  "start": 6.691,
+  "end": 6.909
  },
  {
   "word": "of",
-  "start": 4.219,
-  "end": 4.373
+  "start": 6.945,
+  "end": 6.982
  },
  {
   "word": "the",
-  "start": 4.409,
-  "end": 4.563
+  "start": 7.018,
+  "end": 7.055
  },
  {
   "word": "world's",
-  "start": 4.599,
-  "end": 4.753
+  "start": 7.127,
+  "end": 7.345
  },
  {
   "word": "maple",
-  "start": 4.789,
-  "end": 5.01
+  "start": 7.418,
+  "end": 7.636
  },
  {
   "word": "syrup",
-  "start": 5.046,
-  "end": 5.268
+  "start": 7.709,
+  "end": 8.291
  },
  {
   "word": "So",
-  "start": 5.557,
-  "end": 5.711
+  "start": 8.364,
+  "end": 8.436
  },
  {
   "word": "much",
-  "start": 5.747,
-  "end": 5.901
+  "start": 8.509,
+  "end": 8.727
  },
  {
   "word": "that",
-  "start": 5.937,
-  "end": 6.091
+  "start": 8.8,
+  "end": 8.873
  },
  {
   "word": "it",
-  "start": 6.127,
-  "end": 6.281
+  "start": 8.945,
+  "end": 9.018
  },
  {
   "word": "keeps",
-  "start": 6.316,
-  "end": 6.471
+  "start": 9.055,
+  "end": 9.236
  },
  {
   "word": "a",
-  "start": 6.506,
-  "end": 6.661
+  "start": 9.273,
+  "end": 9.309
  },
  {
   "word": "strategic",
-  "start": 6.696,
-  "end": 6.985
+  "start": 9.382,
+  "end": 9.818
  },
  {
   "word": "reserve",
-  "start": 7.021,
-  "end": 7.31
+  "start": 9.891,
+  "end": 10.618
  },
  {
   "word": "one",
-  "start": 7.456,
-  "end": 7.678
+  "start": 10.691,
+  "end": 10.909
  },
  {
   "word": "giant",
-  "start": 7.714,
-  "end": 7.868
+  "start": 11.127,
+  "end": 11.418
  },
  {
   "word": "warehouse",
-  "start": 7.904,
-  "end": 8.26
+  "start": 11.491,
+  "end": 12.0
  },
  {
   "word": "nearly",
-  "start": 8.406,
-  "end": 8.628
+  "start": 12.073,
+  "end": 12.364
  },
  {
   "word": "sixteen",
-  "start": 8.663,
-  "end": 8.885
+  "start": 12.436,
+  "end": 12.8
  },
  {
   "word": "thousand",
-  "start": 8.921,
-  "end": 9.142
+  "start": 13.018,
+  "end": 13.382
  },
  {
   "word": "barrels",
-  "start": 9.178,
-  "end": 9.4
+  "start": 13.455,
+  "end": 13.891
  },
  {
   "word": "stacked",
-  "start": 9.546,
-  "end": 9.768
+  "start": 14.036,
+  "end": 14.255
  },
  {
   "word": "to",
-  "start": 9.803,
-  "end": 9.958
+  "start": 14.291,
+  "end": 14.327
  },
  {
   "word": "the",
-  "start": 9.993,
-  "end": 10.148
+  "start": 14.4,
+  "end": 14.473
  },
  {
   "word": "ceiling",
-  "start": 10.183,
-  "end": 10.405
+  "start": 14.509,
+  "end": 14.982
  },
  {
   "word": "to",
-  "start": 10.551,
-  "end": 10.706
+  "start": 15.018,
+  "end": 15.055
  },
  {
   "word": "keep",
-  "start": 10.741,
-  "end": 10.896
+  "start": 15.127,
+  "end": 15.273
  },
  {
   "word": "prices",
-  "start": 10.931,
-  "end": 11.153
+  "start": 15.455,
+  "end": 15.636
  },
  {
   "word": "steady",
-  "start": 11.188,
-  "end": 11.41
+  "start": 15.782,
+  "end": 16.218
  },
  {
   "word": "In",
-  "start": 11.794,
-  "end": 11.948
+  "start": 16.291,
+  "end": 16.364
  },
  {
   "word": "2011",
-  "start": 11.984,
-  "end": 12.34
+  "start": 16.436,
+  "end": 17.309
  },
  {
   "word": "a",
-  "start": 12.487,
-  "end": 12.641
+  "start": 17.382,
+  "end": 17.455
  },
  {
   "word": "small",
-  "start": 12.677,
-  "end": 12.831
+  "start": 17.6,
+  "end": 17.745
  },
  {
   "word": "gang",
-  "start": 12.866,
-  "end": 13.021
+  "start": 17.818,
+  "end": 18.109
  },
  {
   "word": "rented",
-  "start": 13.056,
-  "end": 13.278
+  "start": 18.182,
+  "end": 18.327
  },
  {
   "word": "a",
-  "start": 13.314,
-  "end": 13.468
+  "start": 18.4,
+  "end": 18.473
  },
  {
   "word": "corner",
-  "start": 13.504,
-  "end": 13.725
+  "start": 18.545,
+  "end": 18.836
  },
  {
   "word": "of",
-  "start": 13.761,
-  "end": 13.915
+  "start": 18.873,
+  "end": 18.909
  },
  {
   "word": "that",
-  "start": 13.951,
-  "end": 14.105
+  "start": 18.982,
+  "end": 19.2
  },
  {
   "word": "same",
-  "start": 14.141,
-  "end": 14.362
+  "start": 19.309,
+  "end": 19.418
  },
  {
   "word": "warehouse",
-  "start": 14.398,
-  "end": 14.754
+  "start": 19.491,
+  "end": 20.291
  },
  {
   "word": "At",
-  "start": 15.138,
-  "end": 15.293
+  "start": 20.415,
+  "end": 20.436
  },
  {
   "word": "night",
-  "start": 15.328,
-  "end": 15.483
+  "start": 20.509,
+  "end": 20.945
  },
  {
   "word": "they",
-  "start": 15.629,
-  "end": 15.783
+  "start": 21.018,
+  "end": 21.091
  },
  {
   "word": "trucked",
-  "start": 15.819,
-  "end": 16.041
+  "start": 21.164,
+  "end": 21.382
  },
  {
   "word": "out",
-  "start": 16.076,
-  "end": 16.231
+  "start": 21.418,
+  "end": 21.455
  },
  {
   "word": "a",
-  "start": 16.266,
-  "end": 16.42
+  "start": 21.6,
+  "end": 21.648
  },
  {
   "word": "few",
-  "start": 16.456,
-  "end": 16.61
+  "start": 21.697,
+  "end": 21.745
  },
  {
   "word": "barrels",
-  "start": 16.646,
-  "end": 16.868
+  "start": 21.855,
+  "end": 22.4
  },
  {
   "word": "emptied",
-  "start": 17.014,
-  "end": 17.236
+  "start": 22.509,
+  "end": 22.691
  },
  {
   "word": "the",
-  "start": 17.271,
-  "end": 17.426
+  "start": 22.764,
+  "end": 22.8
  },
  {
   "word": "syrup",
-  "start": 17.461,
-  "end": 17.683
+  "start": 22.836,
+  "end": 23.127
  },
  {
   "word": "into",
-  "start": 17.719,
-  "end": 17.94
+  "start": 23.236,
+  "end": 23.345
  },
  {
   "word": "their",
-  "start": 17.976,
-  "end": 18.13
+  "start": 23.418,
+  "end": 23.491
  },
  {
   "word": "own",
-  "start": 18.166,
-  "end": 18.32
+  "start": 23.564,
+  "end": 23.636
  },
  {
   "word": "drums",
-  "start": 18.356,
-  "end": 18.51
+  "start": 23.709,
+  "end": 24.194
  },
  {
   "word": "and",
-  "start": 18.657,
-  "end": 18.811
+  "start": 24.243,
+  "end": 24.291
  },
  {
   "word": "brought",
-  "start": 18.847,
-  "end": 19.001
+  "start": 24.339,
+  "end": 24.436
  },
  {
   "word": "the",
-  "start": 19.037,
-  "end": 19.191
+  "start": 24.509,
+  "end": 24.582
  },
  {
   "word": "barrels",
-  "start": 19.227,
-  "end": 19.448
+  "start": 24.655,
+  "end": 24.945
  },
  {
   "word": "back",
-  "start": 19.484,
-  "end": 19.638
+  "start": 25.091,
+  "end": 25.527
  },
  {
   "word": "Then",
-  "start": 20.022,
-  "end": 20.176
+  "start": 25.6,
+  "end": 25.745
  },
  {
   "word": "a",
-  "start": 20.212,
-  "end": 20.366
+  "start": 25.782,
+  "end": 25.818
  },
  {
   "word": "few",
-  "start": 20.402,
-  "end": 20.556
+  "start": 25.891,
+  "end": 26.036
  },
  {
   "word": "more",
-  "start": 20.592,
-  "end": 20.814
+  "start": 26.182,
+  "end": 26.618
  },
  {
   "word": "Then",
-  "start": 21.197,
-  "end": 21.352
+  "start": 26.691,
+  "end": 26.909
  },
  {
   "word": "dozens",
-  "start": 21.387,
-  "end": 21.609
+  "start": 27.055,
+  "end": 27.855
  },
  {
   "word": "For",
-  "start": 21.993,
-  "end": 22.147
+  "start": 27.891,
+  "end": 27.927
  },
  {
   "word": "about",
-  "start": 22.183,
-  "end": 22.405
+  "start": 28.0,
+  "end": 28.218
  },
  {
   "word": "a",
-  "start": 22.44,
-  "end": 22.595
+  "start": 28.291,
+  "end": 28.364
  },
  {
   "word": "year",
-  "start": 22.63,
-  "end": 22.784
+  "start": 28.436,
+  "end": 28.727
  },
  {
   "word": "the",
-  "start": 22.931,
-  "end": 23.085
+  "start": 28.764,
+  "end": 28.8
  },
  {
   "word": "syrup",
-  "start": 23.121,
-  "end": 23.343
+  "start": 28.945,
+  "end": 29.236
  },
  {
   "word": "flowed",
-  "start": 23.378,
-  "end": 23.6
+  "start": 29.309,
+  "end": 29.6
  },
  {
   "word": "out",
-  "start": 23.635,
-  "end": 23.79
+  "start": 29.673,
+  "end": 29.866
  },
  {
   "word": "and",
-  "start": 23.936,
-  "end": 24.091
+  "start": 29.915,
+  "end": 29.964
  },
  {
   "word": "was",
-  "start": 24.126,
-  "end": 24.28
+  "start": 30.036,
+  "end": 30.109
  },
  {
   "word": "sold",
-  "start": 24.316,
-  "end": 24.47
+  "start": 30.182,
+  "end": 30.4
  },
  {
   "word": "quietly",
-  "start": 24.506,
-  "end": 24.728
+  "start": 30.473,
+  "end": 30.909
  },
  {
   "word": "through",
-  "start": 24.763,
-  "end": 24.918
+  "start": 30.982,
+  "end": 31.055
  },
  {
   "word": "a",
-  "start": 24.953,
-  "end": 25.108
+  "start": 31.091,
+  "end": 31.127
  },
  {
   "word": "business",
-  "start": 25.143,
-  "end": 25.432
+  "start": 31.2,
+  "end": 31.491
  },
  {
   "word": "in",
-  "start": 25.468,
-  "end": 25.622
+  "start": 31.527,
+  "end": 31.564
  },
  {
   "word": "New",
-  "start": 25.658,
-  "end": 25.812
+  "start": 31.636,
+  "end": 31.709
  },
  {
   "word": "Brunswick",
-  "start": 25.848,
-  "end": 26.069
+  "start": 31.782,
+  "end": 32.436
  },
  {
   "word": "And",
-  "start": 26.453,
-  "end": 26.608
+  "start": 32.509,
+  "end": 32.655
  },
  {
   "word": "every",
-  "start": 26.643,
-  "end": 26.932
+  "start": 32.727,
+  "end": 33.018
  },
  {
   "word": "barrel",
-  "start": 26.968,
-  "end": 27.189
+  "start": 33.091,
+  "end": 33.236
  },
  {
   "word": "they",
-  "start": 27.225,
-  "end": 27.379
+  "start": 33.309,
+  "end": 33.455
  },
  {
   "word": "brought",
-  "start": 27.415,
-  "end": 27.569
+  "start": 33.527,
+  "end": 33.673
  },
  {
   "word": "back",
-  "start": 27.605,
-  "end": 27.759
+  "start": 33.818,
+  "end": 34.182
  },
  {
   "word": "they",
-  "start": 27.906,
-  "end": 28.06
+  "start": 34.291,
+  "end": 34.4
  },
  {
   "word": "filled",
-  "start": 28.096,
-  "end": 28.317
+  "start": 34.582,
+  "end": 34.982
  },
  {
   "word": "with",
-  "start": 28.709,
-  "end": 28.864
+  "start": 35.091,
+  "end": 35.2
  },
  {
   "word": "water",
-  "start": 28.899,
-  "end": 29.121
+  "start": 35.273,
+  "end": 35.855
  },
  {
   "word": "It's",
-  "start": 29.505,
-  "end": 29.659
+  "start": 36.097,
+  "end": 36.218
  },
  {
   "word": "the",
-  "start": 29.695,
-  "end": 29.849
+  "start": 36.291,
+  "end": 36.364
  },
  {
   "word": "oldest",
-  "start": 29.885,
-  "end": 30.106
+  "start": 36.436,
+  "end": 36.727
  },
  {
   "word": "trick",
-  "start": 30.142,
-  "end": 30.296
+  "start": 36.764,
+  "end": 36.873
  },
  {
   "word": "in",
-  "start": 30.332,
-  "end": 30.486
+  "start": 36.945,
+  "end": 37.018
  },
  {
   "word": "the",
-  "start": 30.522,
-  "end": 30.676
+  "start": 37.066,
+  "end": 37.115
  },
  {
   "word": "fridge",
-  "start": 30.712,
-  "end": 30.933
+  "start": 37.164,
+  "end": 37.745
  },
  {
   "word": "drink",
-  "start": 31.08,
-  "end": 31.234
+  "start": 37.818,
+  "end": 37.891
  },
  {
   "word": "the",
-  "start": 31.27,
-  "end": 31.424
+  "start": 37.964,
+  "end": 38.0
  },
  {
   "word": "juice",
-  "start": 31.46,
-  "end": 31.681
+  "start": 38.036,
+  "end": 38.473
  },
  {
   "word": "put",
-  "start": 31.828,
-  "end": 31.982
+  "start": 38.545,
+  "end": 38.618
  },
  {
   "word": "the",
-  "start": 32.018,
-  "end": 32.172
+  "start": 38.655,
+  "end": 38.691
  },
  {
   "word": "empty",
-  "start": 32.208,
-  "end": 32.429
+  "start": 38.8,
+  "end": 38.909
  },
  {
   "word": "carton",
-  "start": 32.465,
-  "end": 32.687
+  "start": 38.982,
+  "end": 39.2
  },
  {
   "word": "back",
-  "start": 32.722,
-  "end": 32.877
+  "start": 39.273,
+  "end": 39.782
  },
  {
   "word": "From",
-  "start": 33.261,
-  "end": 33.415
+  "start": 39.855,
+  "end": 39.927
  },
  {
   "word": "the",
-  "start": 33.45,
-  "end": 33.605
+  "start": 39.964,
+  "end": 40.0
  },
  {
   "word": "floor",
-  "start": 33.64,
-  "end": 33.795
+  "start": 40.073,
+  "end": 40.582
  },
  {
   "word": "the",
-  "start": 33.941,
-  "end": 34.096
+  "start": 40.618,
+  "end": 40.655
  },
  {
   "word": "stacks",
-  "start": 34.131,
-  "end": 34.286
+  "start": 40.727,
+  "end": 41.091
  },
  {
   "word": "looked",
-  "start": 34.321,
-  "end": 34.543
+  "start": 41.164,
+  "end": 41.382
  },
  {
   "word": "perfect",
-  "start": 34.578,
-  "end": 34.8
+  "start": 41.636,
+  "end": 42.109
  },
  {
   "word": "Luckily",
-  "start": 35.184,
-  "end": 35.473
+  "start": 42.182,
+  "end": 42.473
  },
  {
   "word": "for",
-  "start": 35.508,
-  "end": 35.663
+  "start": 42.545,
+  "end": 42.618
  },
  {
   "word": "the",
-  "start": 35.698,
-  "end": 35.853
+  "start": 42.655,
+  "end": 42.691
  },
  {
   "word": "thieves",
-  "start": 35.888,
-  "end": 36.11
+  "start": 42.836,
+  "end": 43.345
  },
  {
   "word": "nobody",
-  "start": 36.256,
-  "end": 36.545
+  "start": 43.382,
+  "end": 43.709
  },
  {
   "word": "checks",
-  "start": 36.581,
-  "end": 36.735
+  "start": 43.818,
+  "end": 43.927
  },
  {
   "word": "a",
-  "start": 36.771,
-  "end": 36.925
+  "start": 43.964,
+  "end": 44.0
  },
  {
   "word": "barrel",
-  "start": 36.961,
-  "end": 37.183
+  "start": 44.073,
+  "end": 44.291
  },
  {
   "word": "that",
-  "start": 37.218,
-  "end": 37.373
+  "start": 44.327,
+  "end": 44.364
  },
  {
   "word": "looks",
-  "start": 37.408,
-  "end": 37.563
+  "start": 44.436,
+  "end": 44.655
  },
  {
   "word": "full",
-  "start": 37.598,
-  "end": 37.753
+  "start": 44.727,
+  "end": 45.236
  },
  {
   "word": "Unluckily",
-  "start": 38.136,
-  "end": 38.493
+  "start": 45.309,
+  "end": 46.109
  },
  {
   "word": "in",
-  "start": 38.639,
-  "end": 38.793
+  "start": 46.182,
+  "end": 46.255
  },
  {
   "word": "the",
-  "start": 38.829,
-  "end": 38.983
+  "start": 46.291,
+  "end": 46.327
  },
  {
   "word": "summer",
-  "start": 39.019,
-  "end": 39.241
+  "start": 46.4,
+  "end": 46.545
  },
  {
   "word": "of",
-  "start": 39.276,
-  "end": 39.431
+  "start": 46.618,
+  "end": 46.691
  },
  {
   "word": "2012",
-  "start": 39.466,
-  "end": 39.822
+  "start": 46.764,
+  "end": 47.564
  },
  {
   "word": "an",
-  "start": 39.969,
-  "end": 40.123
+  "start": 47.6,
+  "end": 47.636
  },
  {
   "word": "inspector",
-  "start": 40.159,
-  "end": 40.448
+  "start": 47.709,
+  "end": 48.218
  },
  {
   "word": "had",
-  "start": 40.483,
-  "end": 40.638
+  "start": 48.291,
+  "end": 48.364
  },
  {
   "word": "to",
-  "start": 40.673,
-  "end": 40.828
+  "start": 48.436,
+  "end": 48.509
  },
  {
   "word": "climb",
-  "start": 40.863,
-  "end": 41.018
+  "start": 48.545,
+  "end": 48.8
  },
  {
   "word": "one",
-  "start": 41.053,
-  "end": 41.275
+  "start": 48.873,
+  "end": 48.945
  },
  {
   "word": "to",
-  "start": 41.31,
-  "end": 41.465
+  "start": 49.018,
+  "end": 49.091
  },
  {
   "word": "count",
-  "start": 41.5,
-  "end": 41.655
+  "start": 49.164,
+  "end": 49.382
  },
  {
   "word": "them",
-  "start": 41.69,
-  "end": 41.845
+  "start": 49.455,
+  "end": 49.891
  },
  {
   "word": "It",
-  "start": 42.229,
-  "end": 42.383
+  "start": 49.964,
+  "end": 50.109
  },
  {
   "word": "wobbled",
-  "start": 42.419,
-  "end": 42.64
+  "start": 50.255,
+  "end": 51.055
  },
  {
   "word": "It",
-  "start": 43.024,
-  "end": 43.179
+  "start": 51.127,
+  "end": 51.2
  },
  {
   "word": "was",
-  "start": 43.214,
-  "end": 43.368
+  "start": 51.273,
+  "end": 51.491
  },
  {
-  "word": "empty",
-  "start": 43.404,
-  "end": 43.626
+  "word": "EMPTY",
+  "start": 51.564,
+  "end": 52.218
  },
  {
   "word": "The",
-  "start": 44.01,
-  "end": 44.164
+  "start": 52.405,
+  "end": 52.436
  },
  {
   "word": "next",
-  "start": 44.2,
-  "end": 44.354
+  "start": 52.545,
+  "end": 52.655
  },
  {
   "word": "ones",
-  "start": 44.39,
-  "end": 44.611
+  "start": 52.727,
+  "end": 52.945
  },
  {
   "word": "held",
-  "start": 44.647,
-  "end": 44.801
+  "start": 53.091,
+  "end": 53.309
  },
  {
   "word": "water",
-  "start": 44.837,
-  "end": 45.058
+  "start": 53.382,
+  "end": 53.964
  },
  {
   "word": "Over",
-  "start": 45.347,
-  "end": 45.569
+  "start": 54.073,
+  "end": 54.182
  },
  {
   "word": "a",
-  "start": 45.605,
-  "end": 45.759
+  "start": 54.291,
+  "end": 54.4
  },
  {
   "word": "thousand",
-  "start": 45.795,
-  "end": 46.016
+  "start": 54.473,
+  "end": 54.836
  },
  {
   "word": "barrels",
-  "start": 46.052,
-  "end": 46.273
+  "start": 54.909,
+  "end": 55.2
  },
  {
   "word": "had",
-  "start": 46.309,
-  "end": 46.463
+  "start": 55.273,
+  "end": 55.345
  },
  {
   "word": "been",
-  "start": 46.499,
-  "end": 46.653
+  "start": 55.418,
+  "end": 55.491
  },
  {
   "word": "tampered",
-  "start": 46.689,
-  "end": 46.978
+  "start": 55.564,
+  "end": 55.855
  },
  {
   "word": "with",
-  "start": 47.014,
-  "end": 47.168
+  "start": 55.927,
+  "end": 56.291
  },
  {
   "word": "About",
-  "start": 47.457,
-  "end": 47.678
+  "start": 56.436,
+  "end": 56.582
  },
  {
   "word": "two",
-  "start": 47.714,
-  "end": 47.868
+  "start": 56.618,
+  "end": 56.655
  },
  {
   "word": "thousand",
-  "start": 47.904,
-  "end": 48.126
+  "start": 56.8,
+  "end": 57.164
  },
  {
   "word": "seven",
-  "start": 48.161,
-  "end": 48.383
+  "start": 57.236,
+  "end": 57.382
  },
  {
   "word": "hundred",
-  "start": 48.419,
-  "end": 48.64
+  "start": 57.455,
+  "end": 57.745
  },
  {
   "word": "tonnes",
-  "start": 48.676,
-  "end": 48.897
+  "start": 57.818,
+  "end": 58.109
  },
  {
   "word": "of",
-  "start": 48.933,
-  "end": 49.087
+  "start": 58.145,
+  "end": 58.182
  },
  {
   "word": "syrup",
-  "start": 49.123,
-  "end": 49.345
+  "start": 58.327,
+  "end": 58.618
  },
  {
   "word": "were",
-  "start": 49.38,
-  "end": 49.602
+  "start": 58.727,
+  "end": 58.836
  },
  {
   "word": "gone",
-  "start": 49.637,
-  "end": 49.859
+  "start": 58.909,
+  "end": 59.491
  },
  {
   "word": "Police",
-  "start": 50.243,
-  "end": 50.532
+  "start": 59.794,
+  "end": 59.855
  },
  {
   "word": "arrested",
-  "start": 50.568,
-  "end": 50.856
+  "start": 59.927,
+  "end": 60.364
  },
  {
   "word": "seventeen",
-  "start": 50.892,
-  "end": 51.181
+  "start": 60.436,
+  "end": 60.873
  },
  {
   "word": "men",
-  "start": 51.217,
-  "end": 51.371
+  "start": 60.945,
+  "end": 61.382
  },
  {
   "word": "The",
-  "start": 51.66,
-  "end": 51.814
+  "start": 61.455,
+  "end": 61.527
  },
  {
   "word": "ringleader",
-  "start": 51.85,
-  "end": 52.139
+  "start": 61.564,
+  "end": 61.964
  },
  {
   "word": "got",
-  "start": 52.174,
-  "end": 52.329
+  "start": 62.036,
+  "end": 62.255
  },
  {
   "word": "eight",
-  "start": 52.364,
-  "end": 52.519
+  "start": 62.327,
+  "end": 62.4
  },
  {
   "word": "years",
-  "start": 52.554,
-  "end": 52.709
+  "start": 62.473,
+  "end": 62.691
  },
  {
   "word": "in",
-  "start": 52.744,
-  "end": 52.899
+  "start": 62.764,
+  "end": 62.836
  },
  {
   "word": "prison",
-  "start": 52.934,
-  "end": 53.156
+  "start": 62.873,
+  "end": 63.466
  },
  {
   "word": "And",
-  "start": 53.54,
-  "end": 53.694
+  "start": 63.515,
+  "end": 63.564
  },
  {
   "word": "ten",
-  "start": 53.73,
-  "end": 53.884
+  "start": 63.636,
+  "end": 63.709
  },
  {
   "word": "years",
-  "start": 53.92,
-  "end": 54.074
+  "start": 63.782,
+  "end": 63.927
  },
  {
   "word": "later",
-  "start": 54.11,
-  "end": 54.331
+  "start": 64.0,
+  "end": 64.436
  },
  {
   "word": "Canada's",
-  "start": 54.478,
-  "end": 54.767
+  "start": 64.582,
+  "end": 64.8
  },
  {
   "word": "Supreme",
-  "start": 54.802,
-  "end": 55.091
+  "start": 64.909,
+  "end": 65.164
  },
  {
   "word": "Court",
-  "start": 55.127,
-  "end": 55.281
+  "start": 65.236,
+  "end": 65.455
  },
  {
   "word": "ruled",
-  "start": 55.317,
-  "end": 55.538
+  "start": 65.527,
+  "end": 65.745
  },
  {
   "word": "he",
-  "start": 55.574,
-  "end": 55.728
+  "start": 65.855,
+  "end": 65.964
  },
  {
   "word": "also",
-  "start": 55.764,
-  "end": 55.986
+  "start": 66.036,
+  "end": 66.255
  },
  {
   "word": "owed",
-  "start": 56.021,
-  "end": 56.243
+  "start": 66.327,
+  "end": 66.4
  },
  {
   "word": "a",
-  "start": 56.278,
-  "end": 56.433
+  "start": 66.545,
+  "end": 66.618
  },
  {
   "word": "fine",
-  "start": 56.468,
-  "end": 56.69
+  "start": 66.691,
+  "end": 66.764
  },
  {
   "word": "of",
-  "start": 56.726,
-  "end": 56.88
+  "start": 66.836,
+  "end": 66.909
  },
  {
   "word": "over",
-  "start": 56.916,
-  "end": 57.137
+  "start": 67.055,
+  "end": 67.2
  },
  {
   "word": "nine",
-  "start": 57.173,
-  "end": 57.395
+  "start": 67.309,
+  "end": 67.418
  },
  {
   "word": "million",
-  "start": 57.43,
-  "end": 57.652
+  "start": 67.564,
+  "end": 67.855
  },
  {
   "word": "dollars",
-  "start": 57.687,
-  "end": 57.909
+  "start": 67.927,
+  "end": 68.582
  },
  {
   "word": "or",
-  "start": 58.056,
-  "end": 58.21
+  "start": 68.825,
+  "end": 68.873
  },
  {
   "word": "six",
-  "start": 58.245,
-  "end": 58.4
+  "start": 69.018,
+  "end": 69.164
  },
  {
   "word": "more",
-  "start": 58.435,
-  "end": 58.657
+  "start": 69.236,
+  "end": 69.382
  },
  {
   "word": "years",
-  "start": 58.693,
-  "end": 58.847
+  "start": 69.491,
+  "end": 69.6
  },
  {
   "word": "behind",
-  "start": 58.883,
-  "end": 59.104
+  "start": 69.673,
+  "end": 69.891
  },
  {
   "word": "bars",
-  "start": 59.14,
-  "end": 59.294
+  "start": 70.073,
+  "end": 70.618
  },
  {
   "word": "All",
-  "start": 59.678,
-  "end": 59.833
+  "start": 70.805,
+  "end": 70.836
  },
  {
   "word": "because",
-  "start": 59.868,
-  "end": 60.157
+  "start": 70.909,
+  "end": 71.273
  },
  {
   "word": "one",
-  "start": 60.193,
-  "end": 60.414
+  "start": 71.345,
+  "end": 71.491
  },
  {
   "word": "wobbly",
-  "start": 60.45,
-  "end": 60.672
+  "start": 71.636,
+  "end": 71.927
  },
  {
   "word": "barrel",
-  "start": 60.707,
-  "end": 60.929
+  "start": 72.0,
+  "end": 72.364
  },
  {
   "word": "gave",
-  "start": 60.964,
-  "end": 61.186
+  "start": 72.412,
+  "end": 72.509
  },
  {
   "word": "away",
-  "start": 61.222,
-  "end": 61.443
+  "start": 72.582,
+  "end": 72.8
  },
  {
   "word": "the",
-  "start": 61.479,
-  "end": 61.633
+  "start": 72.873,
+  "end": 72.945
  },
  {
   "word": "theft",
-  "start": 61.669,
-  "end": 61.823
+  "start": 73.018,
+  "end": 73.309
  },
  {
   "word": "of",
-  "start": 61.859,
-  "end": 62.013
+  "start": 73.382,
+  "end": 73.818
  }
 ]

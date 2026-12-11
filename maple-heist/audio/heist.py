@@ -281,8 +281,9 @@ music_n = lufs_to(music, -26.0) * 10 ** (3 / 20)      # standard mix: music +3 d
 sfx_n = lufs_to(sfx, -21.0) * 10 ** (-6 / 20)          # standard mix: SFX -6 dB
 vpath = ROOT / "voice" / "voice.wav"
 if vpath.exists():
-    v = read_wav(str(vpath))
-    v = np.stack([v, v]) if v.ndim == 1 else v
+    v, vsr = read_wav(str(vpath))
+    assert vsr == SR, f"voice.wav must be {SR} Hz, got {vsr}"
+    v = np.vstack([v, v]) if v.shape[0] == 1 else v
     voice = np.zeros((2, N)); voice[:, : min(N, v.shape[1])] = v[:, :N]
     voice = lufs_to(voice, -17.0)
     # duck the music under the voice (envelope follower, 6 dB)
@@ -302,7 +303,26 @@ else:
     duck = np.convolve(duck, np.ones(k) / k, "same")
     music_n = music_n * duck[None, :]
 mix = voice + music_n + sfx_n
-mix = lufs_to(mix, -14.0)
+
+
+def limit(x, ceil_db=-1.5, look=0.005, release=0.08):
+    """look-ahead peak limiter: gain follows the windowed peak, instant attack over the look-ahead, smooth release"""
+    from scipy.ndimage import maximum_filter1d
+    from scipy.signal import lfilter
+    c = 10 ** (ceil_db / 20)
+    pk = maximum_filter1d(np.abs(x).max(0), size=2 * ns(look) + 1)
+    g = np.minimum(1.0, c / np.maximum(pk, 1e-9))
+    a = np.exp(-1.0 / ns(release))
+    # smooth upward (release) only: run a one-pole on 1-g and keep the deeper reduction
+    r = lfilter([1 - a], [1, -a], 1 - g)
+    g = np.minimum(g, 1 - r)
+    k = ns(look)
+    g = np.convolve(g, np.ones(k) / k, "same")
+    return x * np.minimum(g, c / np.maximum(np.abs(x).max(0), 1e-9))[None, :]
+
+
+for _ in range(4):                       # reach -14 LUFS with true peak <= -1 dBTP
+    mix = limit(lufs_to(mix, -14.0))
 tp = true_peak(mix)
 if tp > -1.0:
     mix *= 10 ** ((-1.0 - tp) / 20)

@@ -120,7 +120,7 @@ const C3b = (f: number) => dolly([-12, 1.6, -30], [8, 8.5, -14], pushK(f, F(CUE.
 // 4 inside: down the main aisle between the stacks ("stacked to the ceiling" tilts up), the guard yawns
 const C4a = (f: number) => dolly([-31, 1.7, -0.7], [-6, 2.2, 0.6], pushK(f, sh(4).a, 0.003), { fov: 46 });
 const C4b = (f: number) => dolly([-17, 0.6, -0.9], [-12, 4.2, 4.0], pushK(f, F(CUE.ceiling), 0.0025), { fov: 48, roll: -0.04 });
-const C4c = (f: number) => dolly([-11.5, 1.75, -3.2], [-8.2, 1.6, -0.6], pushK(f, F(CUE.steady), 0.003), { fov: 38 });
+const C4c = (f: number) => dolly([-11.5, 1.75, -3.2], [-8.2, 1.6, -0.6], pushK(f, F(CUE.steady), 0.006), { fov: 38 });
 // 5 day: the gang strolls up to the side door they rented
 const C5a = (f: number) => dolly([54, 1.75, -18], [40.5, 1.6, -11], pushK(f, sh(5).a, 0.0025), { fov: 40 });
 const C5b = (f: number) => dolly([47, 1.6, -13.5], [40.6, 1.55, -10.6], pushK(f, F(CUE.corner), 0.002, 0.005, 28), { fov: 38, roll: 0.04 });
@@ -163,7 +163,7 @@ const CRANE = (f: number): Shot => {
   const a: V3 = [hx + 2.2, HERO_TOP + 0.9, hz - 1.4], b: V3 = [hx + 5, 19, -15];
   return { pos: a.map((v, i) => v + (b[i] - v) * u) as V3, look: [hx + (2 - hx) * u * 0.6, HERO_TOP - 0.1 - 3 * u, hz + 0.8 + 5 * u], fov: 42 + 10 * u, roll: 0 };
 };
-const C16c = (f: number) => dolly([hx + 5, 19, -15], [hx + 0.8, 1.5, hz + 5.8], pushK(f, F(CUE.tonnes), 0.0015), { fov: 52 });
+const C16c = (f: number) => dolly([hx + 5, 19, -15], [hx + 0.8, 1.5, hz + 5.8], pushK(f, F(CUE.tonnes), 0.004), { fov: 52 });
 // 17 night: police lights at the side door, the gang in a line; then the ringleader
 const C17a = (f: number) => dolly([53, 2.0, -21], [43, 1.4, -10.5], pushK(f, sh(17).a, 0.0025), { fov: 44 });
 const C17b = (f: number) => dolly([45.4, 1.65, -14.4], [43.2, 1.55, -11.6], pushK(f, F(CUE.ringleader), 0.0025, 0.006, 26), { fov: 38, roll: -0.04 });
