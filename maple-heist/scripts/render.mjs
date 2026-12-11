@@ -13,7 +13,7 @@ const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts"), public
 const composition = await selectComposition({ serveUrl, id: process.env.COMP || "MapleShort", browserExecutable, chromiumOptions, inputProps });
 let last = -1; const t0 = Date.now();
 await renderMedia({
-  composition, serveUrl, codec: "h264", crf: Number(process.env.CRF || 18), outputLocation: out, scale: Number(scale), inputProps,
+  composition, serveUrl, codec: "h264", crf: Number(process.env.CRF || 18), outputLocation: out, scale: scale.includes("/") ? Number(scale.split("/")[0]) / Number(scale.split("/")[1]) : Number(scale), inputProps,
   browserExecutable, chromiumOptions, concurrency: Number(conc), timeoutInMilliseconds: 240000,
   ...(range ? { frameRange: range.split("-").map(Number) } : {}),
   onProgress: ({ progress, renderedFrames }) => {
